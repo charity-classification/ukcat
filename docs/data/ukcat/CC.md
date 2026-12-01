@@ -3,8 +3,8 @@
 Childcare is a tag in the [UK-CAT classification](../tag_list.md) of charities in the 
 UK. It is part of the [Childcare](CC.md) category.
 
-8,818 charities have been tagged with this tag.
-This represents 4.32% of all charities.
+8,806 charities have been tagged with this tag.
+This represents 4.31% of all charities.
 
 ## Keywords to find charities
 
@@ -20,24 +20,24 @@ The regular expression used to find charities in this tag is:
 
 Income band | Charities with tag | Percent of all charities
 ------------|-------------------:|-------------------------:
-Under £10k | 1,693 | 2.40%
-£10k - £100k | 2,981 | 4.22%
-£100k - £250k | 2,474 | 10.88%
-£250k - £500k | 755 | 6.68%
-£500k - £1m | 357 | 5.07%
-£1m - £10m | 242 | 2.62%
+Under £10k | 1,692 | 2.40%
+£10k - £100k | 2,963 | 4.20%
+£100k - £250k | 2,473 | 10.88%
+£250k - £500k | 761 | 6.68%
+£500k - £1m | 358 | 5.07%
+£1m - £10m | 241 | 2.61%
 Over £10m | 28 | 1.22%
-Total | 8,530 | 4.40%
+Total | 8,516 | 4.39%
 
 
 ## Distribution by charity regulator
 
 Regulator | Charities with tag | Percent of all charities
 ------------|-------------------:|-------------------------:
-ccew | 7,551 | 4.39%
-oscr | 676 | 2.71%
-ccni | 591 | 8.44%
-Total | 8,818 | 4.32%
+ccew | 7,536 | 4.38%
+oscr | 679 | 2.71%
+ccni | 591 | 8.43%
+Total | 8,806 | 4.31%
 
 
 ## Ten largest charities (by income)
@@ -53,20 +53,20 @@ Name | Latest income
 <strong>THE ALDENHAM FOUNDATION</strong> [Charity number: [298140](https://findthatcharity.uk/orgid/GB-CHC-298140)]<br>Trustee of the Aldenham School Charity and St Hilda's Educatioal Trust Ltd, charities engaged in secondary, primary and nursery education. | £22,616,296
 <strong>PRE-SCHOOL LEARNING ALLIANCE</strong> [Charity number: [1096526](https://findthatcharity.uk/orgid/GB-CHC-1096526)]<br>A membership organisation for early years providers, our charitable purpose is to give children the best start in life by providing services that promote child development and support families especially those in deprived areas. This is achieved through early intervention and family services programmes, advising and representing our members and developing our own settings in deprived communities. | £20,709,000
 <strong>The Edinburgh Academy</strong> [Charity number: [SC016999](https://findthatcharity.uk/orgid/GB-SC-SC016999)]<br>The objects of The Edinburgh Academy, in substitution for those set out in the Original Charter, shall be (1) the provision of education in Scotland and in particular at The Edinburgh Academy including all aspects of nursery, primary and secondary education and the provision of all facilities to achieve that. and (2) the furtherance of that and the following objects a contribution to the educational life of Scotland in its widest sense and the provision of benefits related to the purposes of The Edinburgh Academy for those who may not be enrolled pupils at the Edinburgh Academy | £19,755,155
-<strong>WYCLIFFE COLLEGE (INCORPORATED)</strong> [Charity number: [311714](https://findthatcharity.uk/orgid/GB-CHC-311714)]<br>The Charity principally provides education in Stonehouse to boys and girls from the ages of 2 - 18 in its two schools, the Preparatory School, including a Nursery department, and the Senior School; it also runs holiday courses for British and overseas students. | £18,005,941
+<strong>THE INDEPENDENT EDUCATIONAL ASSOCIATION LIMITED</strong> [Charity number: [270156](https://findthatcharity.uk/orgid/GB-CHC-270156)]<br>This charity promotes the advancement of education of children and young persons and to establish schools in any part of the world. The charity now provides education to over 860 pupils from the ages of 2 to 18 through the St James Schools: Nursery School, Prep School and Senior Girls' School situated at Earsby Street, W14 8SH, and Senior Boys' School   at Ashford, Surrey TW15 3DZ. | £17,617,754
 
 
 ## Ten random charities
 
 Name | Latest income
 -----|--------:
-<strong>GAINSBOROUGH ADVENTURE PLAYGROUND CIO</strong> [Charity number: [1130827](https://findthatcharity.uk/orgid/GB-CHC-1130827)]<br>GAPA is a registered charity providing a range of children's services based on adventurous play, aimed at developing positive personal and social behaviour in children the aim isd to promote and deliver high quality adventurous play to children age 0-14 from Gainsborough and the surrounding area. | £163,248
-<strong>CANOLFAN GOFAL PLANT TIDDLYWINKS CHILDCARE CENTRE CYFYNGEDIG</strong> [Charity number: [1092648](https://findthatcharity.uk/orgid/GB-CHC-1092648)]<br>The advancement of education of children in particular through the provision of day care, playgroup sessions and out of school clubs in both Welsh and English mediums. The advancement of child and playcare educational opportunities through both Welsh and English mediums within the county borough of Neath Port Talbot and surrounding areas. | £385,404
-<strong>Stranmillis Parent Teacher Association</strong> [Charity number: [NI104232](https://findthatcharity.uk/orgid/GB-NIC-104232)]<br>Our PTA is made up of a group of elected parents and staff. All parents and staff are invited to share their skills and help at our events. We run a programme of events throughout the school year, which are available to pupils, their family / friends and the wider commmunity. Every year we run several big fundraisers, a Halloween disco, Christmas fair, parent dinner night, international food festival and a summer fair. In addition, we run coffee mornings at the nativity plays and other school functions. We host a welcome event for the new nursery children and parents. We are looking to include a few new fundraising ideas this year including parents running the Dublin marathon, a fun run for the children, parents and teachers. In close consultation with the Principal and teachers we have agreed to focus our efforts to fund a range of items and services that directly benefit the school and the children. The aim of the Discovery Project 2014 – 2017 is to raise £25,000 to support the School to build on its continuing success by enhancing the opportunities we provide for the children to discover their world and develop their understanding of key curricular concepts. In particular we would like to: 1. Extend the resources available for the teaching of reading; 2. Provide a greater range of mathematical resources; 3. Extend the suite of i-pads for in class use. Overall we are a fundraising organisation, but an important part of our role is promoting social inclusion, community relations and providing a less formal communication channel between the parent body and the school. | £78,039
-<strong>CHERNOBYL CHILDREN'S PROJECT (UK)</strong> [Charity number: [1059832](https://findthatcharity.uk/orgid/GB-CHC-1059832)]<br>We provide recuperative holidays in UK and Belarus;  fund children's hospice care; deliver training in many aspects of child care; work with family associations supporting children with cancer, diabetes or disabilities; initiate projects to improve the social and educational opportunties for children and young people with disabilities. | £107,817
-<strong>CLUB4U</strong> [Charity number: [1138059](https://findthatcharity.uk/orgid/GB-CHC-1138059)]<br>Club4U Ltd provides childcare for children aged 2 yrs 7 months - 11 yrs. Club4U Playgroup is open to all local families. The Out of School & Holiday Club is open to children who attend Eastfield & Westfield schools. Club4U Ltd is wholly independent funded by parental fees and funding grants paid in respect of eligible children, OFSTED registered and a member of the Pre-School Learning Alliance. | £184,583
-<strong>ST.PETERS PENGUINS PRE-SCHOOL</strong> [Charity number: [1167958](https://findthatcharity.uk/orgid/GB-CHC-1167958)]<br>Provision of Early Years Child care in the context of a weekday pre-school setting. | £205,866
-<strong>THE DAME EMILY PLAYGROUND</strong> [Charity number: [301687](https://findthatcharity.uk/orgid/GB-CHC-301687)]<br>To provide open space and amenity provision for the public | 
-<strong>Craiglockhart Mother & Toddler Group</strong> [Charity number: [SC017306](https://findthatcharity.uk/orgid/GB-SC-SC017306)]<br>Aims and Objects:- To provide in the interests of social welfare a good environment for babies and children up to the age for five by providing mothers of such children means of alleviation of stress by mutual  support where such support is not readily available from within the community and by providing play facilities for the children in which the mothers can participate as will improve the physical and intellectual development of the children and strengthen the relationship between mother and child. | 
-<strong>Chapelton Community Association</strong> [Charity number: [SC051928](https://findthatcharity.uk/orgid/GB-SC-SC051928)]<br>The organisation's purposes are:  (i) the advancement of citizenship or community development. (ii) the provision of recreational facilities, or the organisation of recreational activities with the object of improving the conditions of life for the persons for whom the facilities or activities are primarily intended. (iii) the advancement of environmental protection or improvement. (iv) the saving of lives.  In furtherance of these purposes the organisation will:  (i) Carry out fundraising activities and organising community events. Prevent individuals in our community from becoming socially excluded by organising community events as well as supporting the creation and ongoing costs of groups such as baby and toddler group. Which will assist people to live more fulfilled lives by encouraging social inclusion. (ii) Arrange community events that promote health and wellbeing along with improving the conditions of life of the community through social interaction and leisure time activities. (iii) Organise litter picks to improve the environment for people and animals  (iv) Contribute to the provision of Defibrillators in the local area and facilitate training in their use. | £8,067
-<strong>SCOTTER PRE-SCHOOL</strong> [Charity number: [1183122](https://findthatcharity.uk/orgid/GB-CHC-1183122)]<br>We are a charity based pre-school. We aim to provide children with an enriched learning through play experience, preparing them for school in a warm, caring, friendly environment. | £145,937
+<strong>YMCA FAIRTHORNE GROUP</strong> [Charity number: [1090981](https://findthatcharity.uk/orgid/GB-CHC-1090981)]<br>Working with communities in Hampshire and IOW & providingAfter School Clubs, Holiday Play Schemes, Volunteering Projects, Early Years Childcare, Residential Group Facilities, Daycamps, National Young Carers Festival, Outreach Youth Projects,In school youth work, Holiday Playschemes for Children With Special Needs, Outdoor Education, Forest School, Supported Housing for Young People, | £13,821,000
+<strong>Taughmonagh Community Forum Ltd</strong> [Charity number: [NI103435](https://findthatcharity.uk/orgid/GB-NIC-103435)]<br>The organisation hosts a qualified advice worker, a Northern Ireland Housing Executive sub office, a part time Health worker and a Community Safety Partnership which includes representatives form the PSNI, NIHE, the Belfast City Council and FASA. It organises Senior Citizens activities, addresses local housing issues and provides interaction between business and the local community, runs education programmes, supports the local youth and social clubs and operates a community resource centre which provides general information to residents and provides facilities to Sure Start to enable them to offer a crèche and playgroup which aims to make childcare affordable and give parents the opportunity to look for work, and also runs a young women's programme and a woman's group. The organisation has strong partnerships with the Benmore and Annadale communites and has cross community/border links with Manorhamilton and Co. Monaghan through Peace 111 partnerships. | £469,707
+<strong>FRIENDS OF WHITCHURCH</strong> [Charity number: [1047710](https://findthatcharity.uk/orgid/GB-CHC-1047710)]<br>Raising funds for Whitchurch primary School and Nursery through various fund raising events during the academic year. | £17,462
+<strong>THE PAROCHIAL CHURCH COUNCIL OF THE ECCLESIASTICAL PARISH OF WIVENHOE</strong> [Charity number: [1165660](https://findthatcharity.uk/orgid/GB-CHC-1165660)]<br>A vibrant expanding church seen as one of the towns major focal points\venues Services are supported by a large team Our building is used for Anglican worship & hosts community groups from other faiths or from no faith at all Uses are varied - concerts;exhibitions;drama;dance;toddler group A warm welcome is given to able & disabled (physically & mentally) young & old (from babies to centenarians!) | £131,234
+<strong>GAP-A THANET COMMUNITY PROJECT</strong> [Charity number: [1084622](https://findthatcharity.uk/orgid/GB-CHC-1084622)]<br>The charity provides programmes which meet needs within the community. Facilities available include UK online centre providing IT education, parenting groups, support group for those caring for people with special needs, youth groups, coffee and cafe bars, play groups, exercise group for elderly. Adult literacy and numeracy classes,working with homeless. Also many short-term activities. | £174,380
+<strong>LIGHTHOUSE BURNHAM</strong> [Charity number: [1182190](https://findthatcharity.uk/orgid/GB-CHC-1182190)]<br>We provide a Christian holiday club for children in Burnham and the surrounding area, in conjunction with local churches of all denominations. We are run solely by volunteers and do not charge to attend. The children engage in activities such as drama, sport, craft, and teaching, which are delivered in ways which enhance understanding of the christian faith and its values. | £14,379
+<strong>Springfield Out Of School Care Club SCIO</strong> [Charity number: [SC024476](https://findthatcharity.uk/orgid/GB-SC-SC024476)]<br>The organisation's purposes are: 1. The provision of care and recreation for children up to 14 years attending Linlithgow schools, in need of care during out of school hours and school holidays 2. The provision of activities that complement and enhance the education of children up to 14 years of age attending Linlithgow schools  | £176,206
+<strong>CHALFONT ST PETER INFANT SCHOOL - SCHOOL FUND</strong> [Charity number: [1127195](https://findthatcharity.uk/orgid/GB-CHC-1127195)]<br>Advancement of education | £14,084
+<strong>CHALDON PRE-SCHOOL</strong> [Charity number: [1185107](https://findthatcharity.uk/orgid/GB-CHC-1185107)]<br>Provision of Early Years Childcare and Education | £186,193
+<strong>HAVERIGG NURSERY & THE CLUBBERS</strong> [Charity number: [1102834](https://findthatcharity.uk/orgid/GB-CHC-1102834)]<br>To provide a high quality stimulating enviroment where children can learn, and grow in confidence and knowledge to become confident individuals. | £337,511

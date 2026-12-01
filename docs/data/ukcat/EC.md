@@ -3,8 +3,8 @@
 Economic and community development is a tag in the [UK-CAT classification](../tag_list.md) of charities in the 
 UK. It is part of the [Economic and community development](EC.md) category.
 
-16,159 charities have been tagged with this tag.
-This represents 7.93% of all charities.
+16,225 charities have been tagged with this tag.
+This represents 7.95% of all charities.
 
 ## Keywords to find charities
 
@@ -20,24 +20,24 @@ The regular expression used to find charities in this tag is:
 
 Income band | Charities with tag | Percent of all charities
 ------------|-------------------:|-------------------------:
-£10k - £100k | 5,101 | 7.22%
-Under £10k | 4,841 | 6.85%
-£100k - £250k | 1,895 | 8.33%
-£250k - £500k | 1,184 | 10.48%
-£1m - £10m | 1,118 | 12.13%
-£500k - £1m | 811 | 11.51%
-Over £10m | 239 | 10.44%
-Total | 15,189 | 7.83%
+Under £10k | 4,815 | 6.82%
+£10k - £100k | 5,113 | 7.24%
+£100k - £250k | 1,900 | 8.36%
+£250k - £500k | 1,193 | 10.48%
+£500k - £1m | 811 | 11.49%
+£1m - £10m | 1,127 | 12.20%
+Over £10m | 240 | 10.46%
+Total | 15,199 | 7.84%
 
 
 ## Distribution by charity regulator
 
 Regulator | Charities with tag | Percent of all charities
 ------------|-------------------:|-------------------------:
-ccew | 10,282 | 5.98%
-oscr | 4,929 | 19.73%
-ccni | 948 | 13.54%
-Total | 16,159 | 7.93%
+ccew | 10,315 | 5.99%
+oscr | 4,962 | 19.83%
+ccni | 948 | 13.53%
+Total | 16,225 | 7.95%
 
 
 ## Ten largest charities (by income)
@@ -53,20 +53,20 @@ Name | Latest income
 <strong>SWANSEA UNIVERSITY</strong> [Charity number: [1138342](https://findthatcharity.uk/orgid/GB-CHC-1138342)]<br>The University advances learning and knowledge by teaching and research, and  engages in activities to promote and contribute to cultural, social and economic development within Wales and beyond. | £325,645,000
 <strong>THE BRITISH RED CROSS SOCIETY</strong> [Charity number: [220949](https://findthatcharity.uk/orgid/GB-CHC-220949)]<br>The British Red Cross helps people in crisis, whoever and wherever they are.  We are part of a global network of volunteers, responding to natural disasters, conflicts and individual emergencies.We enable vulnerable people at home and overseas to prepare for and respond to emergencies in their own communities.  And when the crisis is over, we help people to recover and move on with their lives. | £293,500,000
 <strong>The British Red Cross Society</strong> [Charity number: [SC037738](https://findthatcharity.uk/orgid/GB-SC-SC037738)]<br>To provide assistance to victims of armed conflicts.  To work for the improvement of health for the prevention of disease and for the prevention and alleviation of human suffering in the British Islands and throughout the world. | £293,500,000
-<strong>The Shaw Trust Limited</strong> [Charity number: [SC039856](https://findthatcharity.uk/orgid/GB-SC-SC039856)]<br>The objects of the company are: (a) To relieve any person who is in need because of any disability or because of any other disadvantage resulting from unemployment, youth, age, financial hardship, ill-health or because they are offenders, ex-offenders or are at risk of offending. (b) The promotion of the health, equality and independence of disabled people. and (c) The prevention and relief of poverty. in particular by providing education, training, rehabilitation, support, employment opportunities and personal development opportunities. The company will be non-party in politics and non-sectarian in religion. | £291,074,000
+<strong>THE SHAW TRUST LIMITED</strong> [Charity number: [287785](https://findthatcharity.uk/orgid/GB-CHC-287785)]<br>Shaw Trust provides services to people who are disabled or otherwise disadvantaged, principally to help them find employment or to develop work and independence skills. | £291,074,000
 
 
 ## Ten random charities
 
 Name | Latest income
 -----|--------:
-<strong>SUNDERLAND WOMEN'S CENTRE</strong> [Charity number: [1108695](https://findthatcharity.uk/orgid/GB-CHC-1108695)]<br>SWC aims to instil a sense of purpose & achievement, improve prospects for employment & quality of life, freely without discrimination, by removing barriers to encourage those who may have felt excluded to participate in activities. We offer social & healthy activities, as well as accredited learning in the city centre, with childcare on-site, open to all within Sunderland and surrounding areas. | £91,174
-<strong>GREAT AYTON(YORKS)-WOMEN'S INSTITUTE</strong> [Charity number: [228275](https://findthatcharity.uk/orgid/GB-CHC-228275)]<br>The main purposes of the W.I Organisation are to enable women who are interested in issues associated with rural life, arts, crafts and sciences, to improve & develop conditions of rural life, to advance their education in citizenship, in public questions national & international, in music, drama & cultural subjects & in all branches of agriculture, handicrafts, home economics, health & social wel | £16,875
-<strong>GROUND FLOOR</strong> [Charity number: [515918](https://findthatcharity.uk/orgid/GB-CHC-515918)]<br>The Project was set up in 1981 by local people for local people to provide community facilities for disadvantaged groups living in the Calder Valley, Luddendenfoot and Todmorden of Calderdale.  In addition to developing a number of local community initiatives and not-for-profit social enterprises, the Ground Floor project runs the Salem Community Resource Centre, housing 28 community groups. | £39,927
-<strong>ASHRAM COMMUNITY TRUST</strong> [Charity number: [1099164](https://findthatcharity.uk/orgid/GB-CHC-1099164)]<br>Religious fellowship is provided at four national gatherings during the year, open to members and non-members. Our property in Burngreave, Sheffield, is being renovated, both the communal areas on the ground floor and the residential first floor, but programmes of biblical and interfaith study and discussion are being held  in local groups around the country, currently using Zoom. | £50,362
-<strong>The Quercus Conservation Trust</strong> [Charity number: [1202606](https://findthatcharity.uk/orgid/GB-CHC-1202606)]<br>A charity working to establish, maintain and promote an understanding of the rural environment through practical courses and peer led research.  We work with children, veterans and the wider public to inspire people to appreciate and master these timeless skills through hands on training and education to secure the future preservation and sustainability of our rural heritage. | £3,703
-<strong>The Nine Incorporated Trades of Dundee General Fund Charity</strong> [Charity number: [SC047218](https://findthatcharity.uk/orgid/GB-SC-SC047218)]<br>The organisation's purposes are to continue the charitable works of the Nine Incorporated Trades of Dundee, and in particular:  4.1 The advancement of the arts, heritage, culture or science to include support appropriate to the Nine Incorporated Trades of Dundee. 4.2 The advancement of citizenship or community development. 4.3 The prevention or relief of poverty. 4.4 The advancement of education. 4.5 The advancement of religion. 4.6 The advancement of health.  | £346,379
-<strong>ABL FOUNDATION</strong> [Charity number: [1219329](https://findthatcharity.uk/orgid/GB-CHC-1219329)]<br>3.1 THE OBJECTS OF THE CIO ARE RESTRICTED SPECIFICALLY FOR THE PUBLIC BENEFIT TO ADVANCE THE EDUCATION AND RELIEVE THE NEEDS OF DISABLED YOUNG PEOPLE AGED BETWEEN 18-26, IN PARTICULAR BY:3.1.1 THE PROVISION OF TRAINING, MENTORING AND OTHER ASSOCIATED CAREER DEVELOPMENT SUPPORT; AND3.1.2 REDUCING BARRIERS TO EMPLOYMENT BY FACILITATING ACCESS TO MEANINGFUL WORK EXPERIENCE OPPORTUNITIES, INCLUDING PAID INTERNSHIPS. | 
-<strong>Kirkmichael Community Garden</strong> [Charity number: [SC052109](https://findthatcharity.uk/orgid/GB-SC-SC052109)]<br>The charitable purposes of the SCIO ('the Charitable Purposes') are:  the advancement of community development through provision of and participation in community garden spaces in a sustainable and inclusive manner.  to provide recreational facilities, or the organisation of recreational activities, with the object of improving the conditions of life for the persons for whom the facilities or activities are primarily intended by providing community garden spaces and opportunities for people to keep physically and socially active.  the advancement of education of the general public in horticulture and sustainable development and the protection and improvement of the natural environment through good environmental practices by supporting, encouraging and seeking to improve gardening of all kinds in Kirkmichael through the provision of community garden spaces by encouraging and teaching a range of outdoor skills and pursuits, promoting the benefits of the natural environment and living more sustainably.  to advance environmental improvement through the growing of food locally, leading to a reduction in carbon footprint, increased resilience, and opportunities for recycling organic and other materials and by promoting the benefits of and demonstrating a range of good environmental and horticultural practices such as organic growing, composting, and through reducing, re-using and recycling of resources. | £9,014
-<strong>Dunbeath & Berriedale Development Trust (SCIO)</strong> [Charity number: [SC051770](https://findthatcharity.uk/orgid/GB-SC-SC051770)]<br>The organisation's purposes are:   4.1 The advancement of Education to the citizens of, and visitors to the community.   4.2 The advancement of citizenship and community development.  4.3 The advancement of arts, heritage and culture within the community.  4.4 The provision of recreational facilities or organisation of recreational activities for the citizens of the community.  4.5 The advancement of environmental protection or improvement within the community. ( community refers to the geographical area of Berriedale and Dunbeath CC)  | £1,272
-<strong>THE TENDRING FURNITURE SCHEME</strong> [Charity number: [1108869](https://findthatcharity.uk/orgid/GB-CHC-1108869)]<br>The collection and redistribution of furniture to low income families and individuals in need. The provision of training and work experience to individuals disadvantaged in the employment market. | £238,478
+<strong>TANZANITE EDUCATION FOUNDATION (UK) TRUST</strong> [Charity number: [1212938](https://findthatcharity.uk/orgid/GB-CHC-1212938)]<br>Our objective is to advance the education of primary pupils (ages 1-7 years) at Tanzanite Education Foundation in Mbauda, Tanzania. To advance the health of pupils, staff, parents and wider community by growing fruit, vegetables and farming hens for eggsTo advance education, by assisting in the provision of building a new school to support primary and lower secondary school education | £200
+<strong>HIGH TREES COMMUNITY DEVELOPMENT TRUST</strong> [Charity number: [1079581](https://findthatcharity.uk/orgid/GB-CHC-1079581)]<br>High Trees is Community Development Trust based in Tulse Hill, operating across Lambeth and south London.  We connect with people and communities to strengthen skills and build stronger voices, delivering services in Community Education and Training, Employment and Careers Support, Children Young People and Families and Social Action. | £1,937,380
+<strong>Age Concern Castlederg</strong> [Charity number: [NI103467](https://findthatcharity.uk/orgid/GB-NIC-103467)]<br>Age Concern is a local charity established for the benefit of older people. Membership is free and open to all older people in Castlederg and its environs. The trustees are drawn from the user group. We respond to the needs of users in addressing key issues for rural older people including • Social isolation – befriending, outings, events, activities including community education and recreation • Poverty – advice service and referrals, savings schemes, advice and information • Independent living – identifying and accessing health promotion, early intervention, prevention activities • Positive mental health – identifying opportunities for learning and development eg computers, crafts and arranging group sessions for members We monitor the usage of our activities through roll books and obtain feedback from beneficiaries | £2,493
+<strong>LINCOLNSHIRE RURAL & AGRICULTURAL CHAPLAINCY</strong> [Charity number: [1195180](https://findthatcharity.uk/orgid/GB-CHC-1195180)]<br>The objects of the CIO are to relieve and improve the positive wellbeing of persons resident in rural Lincolnshire by supporting and securing the continuation of the rural and agricultural chaplains for the public benefit. | £105,503
+<strong>Shetland Arts Development Agency</strong> [Charity number: [SC037082](https://findthatcharity.uk/orgid/GB-SC-SC037082)]<br>The objects of SADA shall be: (i)	To advance the education of the public in Shetland in the Arts, in particular the Arts of Dance, Drama, Theatre, Film, Literature, Music, Crafts, Visual Arts and any new form of Media. (ii)	To advance Arts and Culture for the benefit of the public in Shetland. (iii)	To advance Citizenship and Community Development for the benefit of the public in Shetland.  | £2,701,181
+<strong>Irvine Inspire</strong> [Charity number: [SC044052](https://findthatcharity.uk/orgid/GB-SC-SC044052)]<br>The organisation's purposes are: 1. To advance the arts, heritage, culture or science 2. To advance citizenship or community development, including urban regeneration and the promotion of civic responsibility 3. To advance education  | 
+<strong>PETERSFIELD SOCIETY</strong> [Charity number: [213404](https://findthatcharity.uk/orgid/GB-CHC-213404)]<br>Safeguard and improve the environmental quality of Petersfield and the surrounding countryside, safeguard environmental amenities and enhance communication between local public opinion and local/public bodies. | £3,321
+<strong>UNIVERSAL CONFLUENCE OF YOGA VEDANTA LUMINARY TRUST</strong> [Charity number: [1051590](https://findthatcharity.uk/orgid/GB-CHC-1051590)]<br>The Trust teaches Yoga and Vedanta applied philosophy, through Hatha Yoga and meditation courses, Yoga Days and Retreats. We work for the wellbeing and upliftment of everyone irrespective of sexual orientation, age, religion, colour or profession covering physical and mental health issues, domestic abuse, poverty, unemployment, housing and homelessness, bereavements, public service sector etc. | £153,204
+<strong>THE A123 TRUST</strong> [Charity number: [1118941](https://findthatcharity.uk/orgid/GB-CHC-1118941)]<br>The relief of financial hardship among people living or working principally but not exclusively in the geographical area of Africa and Asia by promoting sustainable development through programmes in education, health, and nutrition, water and sanitation and income generation. | £158,353
+<strong>Women of Minority Ethnic Network Scotland</strong> [Charity number: [SC055469](https://findthatcharity.uk/orgid/GB-SC-SC055469)]<br>4.1. The promotion of equality and diversity for the public benefit of minority ethnic women in Scotland through the creation of safe, inclusive and culturally  competent spaces, the amplification of their voices and lived experiences and the promotion of awareness and understanding of the intersectional barriers they  face.  4.2. The advancement of education for the public benefit of minority ethnic women in Scotland through mentoring, training, learning, leadership development and capacity-building opportunities.  4.3. The advancement of citizenship and community development for the public benefit of minority ethnic women in Scotland through networking, forums,  community engagement, and support for participation in civic, social, cultural and community life, including leadership and decision-making. and  4.4. The relief of those in need by reason of disadvantage, being minority ethnic women in Scotland, through guidance, advocacy, peer support, signposting, referral and access to support. | 

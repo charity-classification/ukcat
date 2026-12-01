@@ -3,8 +3,8 @@
 Heritage is a tag in the [UK-CAT classification](../tag_list.md) of charities in the 
 UK. It is part of the [Heritage](HR.md) category.
 
-13,659 charities have been tagged with this tag.
-This represents 6.70% of all charities.
+13,697 charities have been tagged with this tag.
+This represents 6.71% of all charities.
 
 ## Keywords to find charities
 
@@ -20,24 +20,24 @@ The regular expression used to find charities in this tag is:
 
 Income band | Charities with tag | Percent of all charities
 ------------|-------------------:|-------------------------:
-Under £10k | 5,292 | 7.49%
-£10k - £100k | 4,434 | 6.27%
-£100k - £250k | 1,232 | 5.42%
-£250k - £500k | 728 | 6.44%
-£500k - £1m | 428 | 6.07%
-£1m - £10m | 584 | 6.33%
-Over £10m | 132 | 5.76%
-Total | 12,830 | 6.62%
+Under £10k | 5,306 | 7.51%
+£10k - £100k | 4,438 | 6.28%
+£100k - £250k | 1,224 | 5.38%
+£250k - £500k | 735 | 6.45%
+£1m - £10m | 592 | 6.41%
+£500k - £1m | 422 | 5.98%
+Over £10m | 132 | 5.75%
+Total | 12,849 | 6.62%
 
 
 ## Distribution by charity regulator
 
 Regulator | Charities with tag | Percent of all charities
 ------------|-------------------:|-------------------------:
-ccew | 9,316 | 5.42%
-oscr | 3,885 | 15.55%
+ccew | 9,340 | 5.43%
+oscr | 3,899 | 15.58%
 ccni | 458 | 6.54%
-Total | 13,659 | 6.70%
+Total | 13,697 | 6.71%
 
 
 ## Ten largest charities (by income)
@@ -60,13 +60,13 @@ Name | Latest income
 
 Name | Latest income
 -----|--------:
-<strong>DULVERTON WEIR AND LEAT CONSERVATION TRUST</strong> [Charity number: [1167729](https://findthatcharity.uk/orgid/GB-CHC-1167729)]<br>The Trust is engaged in a project to restore and preserve Dulverton's medieval Weir and Leat (known as an Urban Watermill Landscape) working alongside its Partners who are :- Exmoor National Park Authority, Somerset County Council, West Somerset Council, Dulverton Town Council, Westcountry Rivers Trust and British Canoeing. | £9,995
-<strong>Dalry Burns Club</strong> [Charity number: [SC038312](https://findthatcharity.uk/orgid/GB-SC-SC038312)]<br>The objects of the club shall be: To advance the arts, heritage and culture of Scotland by perpetuating the memory of Robert Burns and to promote friendly relationship among the members in the spirit of his fellowship by social gathering in the tradition of this club or in any other manner which the members may decide. | £14,469
-<strong>Northern Ireland Piping And Drumming School</strong> [Charity number: [NI103692](https://findthatcharity.uk/orgid/GB-NIC-103692)]<br>The Northern Ireland Piping + Drumming School is an education body in teaching and learning, encompassing Scottish and Breton Music. NIPDS delivers tuition for bagpipes, snare drumming, bass and tenor drummers, drum-majors and highland dancing. NIPDS puts great emphasis on performance, musical understanding, history and cultural appreciation within the School’s certificate programme. This structured approach covers eight grades of progressive and sequential learning for drumming and piping. Students can attain certification for NIPDS own certificates, PDQB, SQA, Duke of Edinburgh’s and London College of Music (Performance). NIPDS successful collaboration to teach drumming in Clifton School Bangor for pupils with Additional Educational Needs (AEN) is being extended to develop confidence and encourage mainstream integration. The school places great emphasis on standards in both the theory of music and practical playing and appoints an external examiner annually to monitor and report on the performances of students undertaking school examinations. The school currently premises at Laurelhill Community School, Lisburn and Portora Royal School, Enniskillen. | £52,200
-<strong>Scottish Industrial Preservation Trust</strong> [Charity number: [SC041633](https://findthatcharity.uk/orgid/GB-SC-SC041633)]<br>To preserve for public benefit Scotlands famous industrial heritage.  To foster pride in Scotlands industrial heritage.   To promote an understanding of Scotlands role in industrialisation, to gather information on Scottish industrial companies, and key industrial sectors which are distinctly Scottish.  To maintain, improve and advance the education of children, young  people and adults by the encouragement of the teaching of industrial history of Scotland. | 
-<strong>THE NEEDHAM RESEARCH INSTITUTE</strong> [Charity number: [311459](https://findthatcharity.uk/orgid/GB-CHC-311459)]<br>Building on the late Dr Joseph Needham's foundation, the Institute facilitates, promotes and develops academic research, publication and teaching in the fields of the history of science, medicine and technology in East Asia. | £583,435
-<strong>HIS KINGDOM CHURCH UK</strong> [Charity number: [1213654](https://findthatcharity.uk/orgid/GB-CHC-1213654)]<br>The charity's objectives are to advance the message of Jesus Christ in line with its statement of beliefs,  in Essex, the United Kingdom and other parts of the world as the trustees decide. To relieve sickness and promote good health through prayer and by providing financial or practical help to those in need. To increase understanding of Christian doctrine, history and awareness. | £30,922
-<strong>Ardross Church Trust</strong> [Charity number: [SC043806](https://findthatcharity.uk/orgid/GB-SC-SC043806)]<br>The Trustees shall hold and apply such funds and assets as may from time to time be comprised in the Trust Property, in trust for the following purposes:- (a) The advancement of the Christian religion through the provision of the ordinances and rites of the Christian faith, (b) The advancement of heritage through the preservation and maintenance of Ardross Church, and  (c) The advancement of citizenship and community development through the provision of Ardross Church for social use by the local community and general public.  | £20,800
-<strong>JOHN ANDREWS CHARITABLE TRUST</strong> [Charity number: [1002140](https://findthatcharity.uk/orgid/GB-CHC-1002140)]<br>Make donations for heritage and other charitable purposes | £188,277
-<strong>CATHERINE HATTON</strong> [Charity number: [256376](https://findthatcharity.uk/orgid/GB-CHC-256376)]<br>Maintenance and repair of the parish church of All Saints, Landbeach | £285
-<strong>RESTLESS DEVELOPMENT</strong> [Charity number: [1127488](https://findthatcharity.uk/orgid/GB-CHC-1127488)]<br>RESTLESS DEVELOPMENT is an INGO with a mission to "harness the collective power of young leaders to create a better world"- working across 4 impact priority areas. It has been operating since 1985 under charity no. 292492. On 1 October 2009 it incorporated as a company limited by guarantee and therefore began operating under the charity no. above. Pl refer charity no. 292492 for accounting history | £8,364,000
+<strong>KEMP TOWN SOCIETY</strong> [Charity number: [1146155](https://findthatcharity.uk/orgid/GB-CHC-1146155)]<br>Monitors available information for alteration and development proposals within the Kemp Town Conservation area and raises comments/objections with appropriate authorities. Campaigns against inappropriate development within the area. Liaison with heritage organisations and similar associations. Informs members of matters of conservation interest. Fundraising activities relating to the above. | £6,743
+<strong>FARNDON WAR MEMORIAL HALL</strong> [Charity number: [500050](https://findthatcharity.uk/orgid/GB-CHC-500050)]<br>Village hall operated for the benefit of the village and surrounding area. Management committee comprising elected officers and members from each organisation using the hall facilities running costs subsidised by parish council grant. | £18,857
+<strong>Douglas Community Development Company</strong> [Charity number: [SC050572](https://findthatcharity.uk/orgid/GB-SC-SC050572)]<br>4.1 the advancement of citizenship or community development by supporting other community based organisations in response to local needs, inspiring residents and young people in the community and offering volunteering opportunities which will help to relieve need, advance health, well-being, education, employability, aspiration and community cohesion. and. 4.2 the advancement of arts, heritage, cultural or science by preserving, for the benefit of the general public the historical, architectural and constructional heritage that may exist in and around the Community in buildings.  | £13,533
+<strong>LINCOLN MALE VOICE CHOIR</strong> [Charity number: [1208482](https://findthatcharity.uk/orgid/GB-CHC-1208482)]<br>The charity is set up to achieve (a) Relief of those in need  (b) Arts/Culture/Heritage/Science (c) Promoting arts or crafts. | £9,482
+<strong>THE DRUB VILLAGE INSTITUTE</strong> [Charity number: [1056840](https://findthatcharity.uk/orgid/GB-CHC-1056840)]<br>Drub Village Institute functions for the advantage and benefit of the inhabitants of and visitors to the village of Drub.  Funds raised are used to improve the environment, retain our heritage, provide additional facilities and improve safety and security for all age groups. | £620
+<strong>PRESTWICH WAR MEMORIAL HALL</strong> [Charity number: [503248](https://findthatcharity.uk/orgid/GB-CHC-503248)]<br>Bury Council operate/manage the hall on behalf of the Charity. | 
+<strong>THE BYRON SOCIETY</strong> [Charity number: [265458](https://findthatcharity.uk/orgid/GB-CHC-265458)]<br>To educate the public in and to promote research into the life and work of the Poet Lord Byron and the history and literature of each country with which he was associated. | 
+<strong>ROYAL FLEET AUXILIARY ASSOCIATION</strong> [Charity number: [1093950](https://findthatcharity.uk/orgid/GB-CHC-1093950)]<br>Furthering the efficiency of the RFA Service through esprit de corps.Association and fellowship for the retiredSupport for serving and past Members of the Service, and their dependants, in illness, bereavement or injury on active serviceOperating a museum to preserve the history, deeds and sacrifices of the Service.Fundraising.Minor grants to maritime related small charities. | £23,858
+<strong>Port Ellen Harbour Association Limited</strong> [Charity number: [SC032157](https://findthatcharity.uk/orgid/GB-SC-SC032157)]<br>(1) To build, develop, maintain, repair, conserve, restore and/ or improve Port Ellen Harbour for the benefit of the general public, in particular the residents of Islay and Jura.  (2) To relieve unemployment in such ways as may be thought fit, including assistance to find employment.  (3) To provide facilities for recreation and other leisure time occupation available to the public at large with a view to improving their conditions of life.  (4) To promote, establish, operate and/or support other schemes of a charitable nature for the benefit of the general public. | £65,684
+<strong>TRUST FOR THE DEVELOPMENT OF PAKISTAN</strong> [Charity number: [1121462](https://findthatcharity.uk/orgid/GB-CHC-1121462)]<br>Supporting a charitable hospital in primary eye care programme, sight restoring operations and training. | £200

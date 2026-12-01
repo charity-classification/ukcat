@@ -3,8 +3,8 @@
 Charitable activities is a tag in the [UK-CAT classification](../tag_list.md) of charities in the 
 UK. It is part of the [Charitable activities](CA.md) category.
 
-29,726 charities have been tagged with this tag.
-This represents 14.58% of all charities.
+29,802 charities have been tagged with this tag.
+This represents 14.60% of all charities.
 
 ## Keywords to find charities
 
@@ -20,24 +20,24 @@ The regular expression used to find charities in this tag is:
 
 Income band | Charities with tag | Percent of all charities
 ------------|-------------------:|-------------------------:
-Under £10k | 10,753 | 15.22%
-£10k - £100k | 9,313 | 13.18%
-£100k - £250k | 2,772 | 12.19%
-£250k - £500k | 1,606 | 14.21%
-£500k - £1m | 1,298 | 18.42%
-£1m - £10m | 1,850 | 20.07%
-Over £10m | 391 | 17.07%
-Total | 27,983 | 14.43%
+Under £10k | 10,759 | 15.23%
+£10k - £100k | 9,285 | 13.15%
+£100k - £250k | 2,784 | 12.24%
+£250k - £500k | 1,621 | 14.24%
+£500k - £1m | 1,293 | 18.32%
+£1m - £10m | 1,860 | 20.13%
+Over £10m | 391 | 17.04%
+Total | 27,993 | 14.43%
 
 
 ## Distribution by charity regulator
 
 Regulator | Charities with tag | Percent of all charities
 ------------|-------------------:|-------------------------:
-ccew | 26,066 | 15.16%
-oscr | 2,895 | 11.59%
-ccni | 765 | 10.93%
-Total | 29,726 | 14.58%
+ccew | 26,135 | 15.19%
+oscr | 2,904 | 11.60%
+ccni | 763 | 10.89%
+Total | 29,802 | 14.60%
 
 
 ## Ten largest charities (by income)
@@ -45,9 +45,9 @@ Total | 29,726 | 14.58%
 Name | Latest income
 -----|--------:
 <strong>THE CHARITIES AID FOUNDATION</strong> [Charity number: [268369](https://findthatcharity.uk/orgid/GB-CHC-268369)]<br>The Charities Aid Foundation exists to accelerate progress in society towards a fair and sustainable future for all. We work at the centre of the giving world, to drive greater and more impactful giving through tailored, innovative and strategic services for individual and corporate donors, and to help social purpose organisations to build their resilience and do more of their life-changing work | £1,390,589,000
-<strong>British Council</strong> [Charity number: [SC037733](https://findthatcharity.uk/orgid/GB-SC-SC037733)]<br>(a)         promote cultural relationships between the people of the United Kingdom and other countries. (b)         develop a wider knowledge of the English language. and (c)          encourage educational co-operation between the United Kingdom and other countries, support the advancement of United Kingdom education and education standards overseas, and otherwise promote education.  | £1,010,444,268
 <strong>THE BRITISH COUNCIL</strong> [Charity number: [209131](https://findthatcharity.uk/orgid/GB-CHC-209131)]<br>The British Council creates friendly knowledge and understanding between the people of the UK and other countries. We do this by making a positive contribution to the UK and the countries we work with. We reach millions of people across the world, working with over 100 countries in the fields of arts and culture, English language, education and civil society. | £1,010,444,268
-<strong>THE ARTS COUNCIL OF ENGLAND</strong> [Charity number: [1036733](https://findthatcharity.uk/orgid/GB-CHC-1036733)]<br>Arts Council England works to get great art to everyone by championing, developing and investing in artistic experiences that enrich people's lives.  As the national development agency for the arts we support a range of artistic activities, acting as an independent body at arm's length from government.  'Achieving great art for everyone' is our 10-year strategic framework for the arts. | £843,062,677
+<strong>British Council</strong> [Charity number: [SC037733](https://findthatcharity.uk/orgid/GB-SC-SC037733)]<br>(a)         promote cultural relationships between the people of the United Kingdom and other countries. (b)         develop a wider knowledge of the English language. and (c)          encourage educational co-operation between the United Kingdom and other countries, support the advancement of United Kingdom education and education standards overseas, and otherwise promote education.  | £1,010,444,268
+<strong>THE ARTS COUNCIL OF ENGLAND</strong> [Charity number: [1036733](https://findthatcharity.uk/orgid/GB-CHC-1036733)]<br>Arts Council England works to get great art to everyone by championing, developing and investing in artistic experiences that enrich people's lives.  As the national development agency for the arts we support a range of artistic activities, acting as an independent body at arm's length from government.  'Achieving great art for everyone' is our 10-year strategic framework for the arts. | £928,827,333
 <strong>Cancer Research UK</strong> [Charity number: [SC041666](https://findthatcharity.uk/orgid/GB-SC-SC041666)]<br>The objects for which the Company is established are to protect and promote the health of the public in particular by research into the nature, causes, diagnosis, prevention, treatment and cure of all forms of cancer, including the development of findings of research into practical applications for the prevention, treatment and cure of cancer and in furtherance of that primary object, to provide information and raise public understanding of such matters. | £734,753,802
 <strong>CANCER RESEARCH UK</strong> [Charity number: [1089464](https://findthatcharity.uk/orgid/GB-CHC-1089464)]<br>Cancer Research UK is dedicated to saving lives through research. Our mission is to prevent, control and cure cancer through our ground-breaking research and in the last 40 years our work has helped double survival rates. But there is more work to be done. The only charity fighting over 200 types of cancer, we rely on every pound donated to help get us closer to beating cancer. | £734,753,802
 <strong>LLOYD'S REGISTER FOUNDATION</strong> [Charity number: [1145988](https://findthatcharity.uk/orgid/GB-CHC-1145988)]<br>Lloyd's Register Foundation promotes safety and education. Most of the consolidated income is attributable to the Lloyd's Register Group, a trading group that distributes profit to the Foundation. It is received dividends and not the consolidated trading income that is available to the Foundation. The trading group is a 'Social Investment' that also furthers the Foundation's charitable aims. | £691,735,000
@@ -60,13 +60,13 @@ Name | Latest income
 
 Name | Latest income
 -----|--------:
-<strong>THE LEWIS TRUST</strong> [Charity number: [295231](https://findthatcharity.uk/orgid/GB-CHC-295231)]<br>The charity makes cash donations to other recognised charitable organisations particularly in the South Devon area | £4,899
-<strong>NORTHERN ARCHITECTURAL ASSOCIATION</strong> [Charity number: [241570](https://findthatcharity.uk/orgid/GB-CHC-241570)]<br>The Association makes grants to individuals and organisations in relation to architecture and architectural education. | £5,905
-<strong>THE GREENBERG FOUNDATION</strong> [Charity number: [1207323](https://findthatcharity.uk/orgid/GB-CHC-1207323)]<br>(I) FOR THE PUBLIC BENEFIT TO PROMOTE THE EDUCATION OF PEOPLE OF ALL AGES AROUND THE WORLD IN SUCH WAYS AS THE CHARITY TRUSTEES THINK FIT, INCLUDING AWARDING TO SUCH PERSONS SCHOLARSHIPS, MAINTENANCE ALLOWANCES OR GRANTS; OR BY GRANTS TO CHARITIES OR OTHER ORGANIZATIONS WORLDWIDE THAT PROVIDE EDUCATION;(II) THE PREVENTION OR RELIEF OF POVERTY OR FINANCIAL HARDSHIP ANYWHERE IN THE WORLD BY PROVIDING: GRANTS OR LOANS TO INDIVIDUALS IN NEED AND/OR CHARITIES, OR OTHER ORGANIZATIONS WORKING TO PREVENT OR RELIEVE POVERTY OR FINANCIAL HARDSHIP;(III) TO ADVANCE THE ORTHODOX JEWISH RELIGION WORLDWIDE FOR THE BENEFIT OF THE PUBLIC IN ACCORDANCE WITH THE PRINCIPLES OF THE CODE OF JEWISH LAW (SHULCHAN ARUCH).(IV) TO PROMOTE AND PROTECT THE PHYSICAL AND MENTAL HEALTH OF SUFFERERS OF ANY MEDICAL CONDITIONS AROUND THE WORLD THROUGH THE PROVISION OF FINANCIAL ASSISTANCE, SUPPORT AND MEDICAL ADVICE. | £242,302
-<strong>EPWORTH & ISLE OF AXHOLME ROTARY CLUB TRUST FUND</strong> [Charity number: [1144424](https://findthatcharity.uk/orgid/GB-CHC-1144424)]<br>Working locally, nationally ,and Internationally as part of Rotary International, the club responds to needs in the community and further afield as the occasions arise. Recent monies have been raised for relief of famine in the Horn of Africa, mosquito nets for anti malarial use , the RNLI, water aid, A local Hospice and the RI ,end polio now campaign | £3,172
-<strong>4TH MORETON SCOUT GROUP</strong> [Charity number: [1014827](https://findthatcharity.uk/orgid/GB-CHC-1014827)]<br>SCOUTING ACTIVITIES IN ACCORDANCE WITH POLICY ORGANISATION AND RULES OF THE SCOUT ASSOCIATION. | £26,557
-<strong>DE HAVILLAND AIRCRAFT MUSEUM TRUST LIMITED</strong> [Charity number: [286794](https://findthatcharity.uk/orgid/GB-CHC-286794)]<br>A) The restoration, maintenance and preservation of the prototype dh98 Mosquito W4050 and other de Havilland aircraft and artifacts of historical interest for the instruction and edification of the public. B) To apply a proportion of the excess of income over expenditure in any year by way of grants to the RAF Benevolent Fund or other charity or charities as the directors shall determine. | £314,256
-<strong>BARFORD COMMUNITY CHARITY</strong> [Charity number: [1122038](https://findthatcharity.uk/orgid/GB-CHC-1122038)]<br>We raise funds for village projects which will regenerate the local community.  Our first project has been to help in the launch of a community shop and internet cafe.  The shop provides employment to c 60 volunteeer staff and to two paid staff. It fills a necessary social function by bringing the village together, providing a source of groceries and a meeting place.  Village cohesion is enhanced | £28,899
-<strong>THE WOODHILL CHARITABLE TRUST</strong> [Charity number: [1177284](https://findthatcharity.uk/orgid/GB-CHC-1177284)]<br>The trustees have referred to the guidance contained in the Charity Commission's general guidance on public benefit when reviewing the charity's purposes and aims, and when planning future activities. In particular how planned activities will contribute to the achievement of the objectives and aims. The main activity undertaken for the public benefit is the making of grants to other reg charities. | £17,260
-<strong>THE RUARDEAN EVANGELICAL TRUST</strong> [Charity number: [284425](https://findthatcharity.uk/orgid/GB-CHC-284425)]<br>TO GRANT AID THE RELIGIOUS AND OTHER CHARITABLE WORK OF ANY EVANGELICAL FREE CHURCH OR CHURCHES WITHIN A RADIUS OF 30 MILES OR RUARDEAN. | £4,467
-<strong>LET JUNE</strong> [Charity number: [1161633](https://findthatcharity.uk/orgid/GB-CHC-1161633)]<br>Assist children in full time education up to the age of 17 through the provision of grants to improve their quality of life | £50
+<strong>PROJECT BUZZ</strong> [Charity number: [1141034](https://findthatcharity.uk/orgid/GB-CHC-1141034)]<br>Buzz provides holistic support for separated families. Based in Sheffield, Buzz provides services across Yorkshire, Derbyshire and Ipswich. Services include Family Time (Supported, Supervised, Changeover, Virtual, Postal and Reconnections), Cooperative parenting support, Life Story, Drug Patch Testing, Resolution meetings, advocacy and a Listening service. | £230,200
+<strong>MAKAADO CHARITY ORGANISATION</strong> [Charity number: [1195294](https://findthatcharity.uk/orgid/GB-CHC-1195294)]<br>The prevention or relief of poverty or financial hardship, specifically but not limited to the neighbouring countries of Eritrea by providing grants, items and support to individuals in need and/or other charities and organisations, sponsoring of orphans and assisting in the provision of education, training, healthcare projects and all the necessary support designed to enable the poor. | £3,926
+<strong>THE WAYNFLETE SINGERS</strong> [Charity number: [285107](https://findthatcharity.uk/orgid/GB-CHC-285107)]<br>a) the education of the public in the art and science of music; andb) the promotion of choral singing and of the performance of choral and other musical works. | £89,974
+<strong>University Of The Third Age - U3a (Arbroath)</strong> [Charity number: [SC024663](https://findthatcharity.uk/orgid/GB-SC-SC024663)]<br>2.1 The objectives shall be to advance the education of the public and in particular mature adults residing in Arbroath and surrounding district and in furtherance thereof :- 2.2 To provide opportunities for leisure and recreational activities. 2.3 To encourage and assist in the formation and operation of U3A groups in Angus | £2,693
+<strong>CHARITIES OF VISCOUNTESS WARREN BULKELEY (EXCLUSIVE OF THE EDUCATIONAL FOUNDATION)</strong> [Charity number: [236255](https://findthatcharity.uk/orgid/GB-CHC-236255)]<br>Make grants for the benefit of the poor and needy in Poynton. | £232
+<strong>Rasul Charitable Trust</strong> [Charity number: [SC024135](https://findthatcharity.uk/orgid/GB-SC-SC024135)]<br>(1) the charitable purpose of relieving poverty, distress or suffering in any part of the world (including starvation, sickness or any physical disability or affliction) whether arising from any public calamity (including famine, earthquake, war or civil disturbance) or from immediate or continuing result of want of natural or artificial resources or the means to develop them or howsoever otherwise arising. (2) to promote in any part of the world educational societies, clubs, funds or organisations for the purpose of providing education for adults or children whether by the provision of buildings or equipment or scholarships or grants to organisations or in such other manner as the Trustees think fit. (3) to promote the extension of any established religion in any part of the world whether by provision of buildings for worship or education, the distribution of religious material, religious education or contributions to the work of religious organisations. (4)to benefit in any way such other charitable object or objects in any part of the world as the Trustees shall in their absolute discretion think fit to support or establish. | £23,882
+<strong>EDITH CAVELL FUND FOR NURSES</strong> [Charity number: [1160148](https://findthatcharity.uk/orgid/GB-CHC-1160148)]<br>Cavell is the charity supporting UK nurses, midwives and nursing associates, working and retired, when they're suffering personal or financial hardship. We offer a package of support to help everyone who gets in touch, giving emotional support, advice on maximising benefits, signposting to specialist services and grants to relieve financial hardship for those at greatest risk. | £1,230,892
+<strong>CAROLINE LINDLEY'S EDUCATIONAL FOUNDATION</strong> [Charity number: [311156](https://findthatcharity.uk/orgid/GB-CHC-311156)]<br>Provide financial support for young people of Hethersett | £3,648
+<strong>DINA PERELMAN TRUST LIMITED</strong> [Charity number: [274165](https://findthatcharity.uk/orgid/GB-CHC-274165)]<br>The charity's principle activity throughout the year was the provision and distribution of donations and grants to charities. The charity aims to maximise it's grants and donations on an annual basis. | £1,233,883
+<strong>THE GREAT YARMOUTH SEAMEN'S TRUST</strong> [Charity number: [234135](https://findthatcharity.uk/orgid/GB-CHC-234135)]<br>The trustees firstly administer the charity's income to include the repair and insurance of The Fishermen's Rest Room NR30 3AH. The remaining income is administered by giving hardship grants to people who have work in fishing, other than for sport or pastime, worked in connection with the beach and sea in the Gt. Yarmouth area, excluding those persons employed in the amusement or scavenging areas. | £3,193
